@@ -10,7 +10,7 @@ import { getListingDetail, parseListingSlug } from "@/lib/idx/listingDetail";
 import { searchListings } from "@/lib/idx/search";
 import { idxConfigured } from "@/lib/idx/config";
 
-export const revalidate = 900;
+export const revalidate = 1800;
 
 type Params = { params: Promise<{ slug: string }> };
 

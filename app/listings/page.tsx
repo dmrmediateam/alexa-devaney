@@ -9,7 +9,7 @@ import { filtersFromParams } from "@/lib/idx/filterParams";
 import { searchListings } from "@/lib/idx/search";
 import { idxConfigured } from "@/lib/idx/config";
 
-export const revalidate = 60;
+export const revalidate = 300;
 
 type Params = { searchParams: Promise<Record<string, string | string[] | undefined>> };
 
